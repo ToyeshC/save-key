@@ -4,6 +4,8 @@ A small quality-of-life skill for [Claude Code](https://claude.com/claude-code).
 
 Copy an API key, then tell Claude to save it. The key goes into an env file, never into the chat, and the clipboard is emptied afterwards.
 
+![save-key demo: copy a key, say "save the openai key", and Claude saves and checks it](demo.gif)
+
 An example session (the output is illustrative):
 
 ```text
@@ -82,6 +84,7 @@ Claude chooses the variable name and file:
 SKILL.md        instructions Claude follows
 save-key.sh     saves the clipboard key to an env file
 check-key.sh    checks a saved key against a read-only endpoint
+demo.gif        the demo above
 LICENSE         MIT
 ```
 
