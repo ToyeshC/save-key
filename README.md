@@ -82,6 +82,7 @@ Claude chooses the variable name and file:
 SKILL.md        instructions Claude follows
 save-key.sh     saves the clipboard key to an env file
 check-key.sh    checks a saved key against a read-only endpoint
+LICENSE         MIT
 ```
 
 ## Limits
@@ -93,4 +94,4 @@ check-key.sh    checks a saved key against a read-only endpoint
 
 ## License
 
-No license file yet.
+MIT. Use, copy, change and share it freely, including in commercial work. See [LICENSE](LICENSE).
